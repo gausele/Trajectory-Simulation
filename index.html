@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>asteroid impact sim</title>
+    <style>
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        
+        canvas {
+            display: block;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="info" style="position:absolute; top:10px; left:10px; color:white; font-family:sans-serif; z-index:100;">
+        <div>Asteroid Initial Position: <span id="initPos"></span></div>
+        <div>Asteroid Initial Velocity: <span id="initVel"></span></div>
+        <div>Impact Time: <span id="impactTime">-</span> Hours (approx)</div>
+        <div>Impact Location: <span id="impactLoc">-</span></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script type="module" src="script.js"></script>
+
+
+</body>
+
+</html>
